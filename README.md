@@ -84,7 +84,7 @@ te.detect_change_points(df, date_col='date', feature_col='col', model='l2')
 te.plot_monthly_importance(df, date_col='date', target_col='target', feature_name='col')
 
 # 6. HP Filter Decomposition
-te.plot_hp_decomposition(df, date_col='date', feature_col='col')
+te.plot_monthly_trend(df, date_col='date', feature_col='col')
 ```
 
 ## Contributing
